@@ -2,7 +2,7 @@
 .hugo_build.lock
 public/
 resources/
-notes/
+/notes
 
 static/slides/*.html
 
