@@ -4,6 +4,9 @@ public/
 resources/
 /notes
 
+# Instrucciones locales para Claude Code (no se publican)
+/CLAUDE.md
+
 static/slides/*.html
 
 # Intermediate slides (after @include expansion)
