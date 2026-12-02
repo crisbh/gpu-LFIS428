@@ -14,7 +14,7 @@
  *   psi <- exp(-i V dt/2) psi
  *
  * La FFT 2D se hace con FFTs 1D radix-2 por filas y luego por columnas
- * (N debe ser potencia de 2). En la GPU se reemplaza por cuFFT.
+ * (N debe ser potencia de 2). En la GPU se puede reemplazar por cuFFT.
  *
  * Condición inicial: el estado fundamental desplazado a (x0, 0), un estado
  * coherente. Su centro oscila como una partícula clásica:

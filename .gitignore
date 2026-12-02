@@ -2,7 +2,10 @@
 .hugo_build.lock
 public/
 resources/
-notes/
+/notes
+
+# Instrucciones locales para Claude Code (no se publican)
+/CLAUDE.md
 
 static/slides/*.html
 
